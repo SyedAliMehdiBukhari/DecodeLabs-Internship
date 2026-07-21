@@ -19,8 +19,16 @@ responses = {
     "bye": "Goodbye! Have a great day."
 }
 
+# Welcome
+print('\n')
+print("--------------------------------")
+print("Welcome to Rule Based AI Chatbot")
+print("--------------------------------")
+
+
 # Getting User Input
 def get_user_input():
+    print('\n')
     raw_input = input("You: ")
     cleaned_input = raw_input.lower().strip()
     return cleaned_input
@@ -31,4 +39,5 @@ while True:
     if user_input == "exit" or user_input == "bye":
         break
     reply = responses.get(user_input,"I do not understand")
+    print('\n')
     print(f"AI: {reply}")
