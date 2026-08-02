@@ -23,6 +23,31 @@ A Python-based **Rule-Based AI Chatbot** that processes user inputs and matches 
   python 01_Project_Rule_Based_AI_Chatbot/chatbot.py
   ```
 
+### Project 02: Titanic Survival Prediction
+
+A machine learning project that predicts passenger survival on the Titanic using **Logistic Regression** and robust data preprocessing pipelines.
+
+#### 🌟 Features
+- **Exploratory Data Analysis (EDA)**: Thorough analysis of dataset structure, missing values, and visual outlier detection using Seaborn boxplots.
+- **Robust Preprocessing Pipeline**: Built using Scikit-Learn's `Pipeline` and `ColumnTransformer`:
+  - **Numerical Features**: Median imputation (`SimpleImputer`) and scaling (`StandardScaler`) for numerical variables.
+  - **Categorical Features**: Mode imputation (`SimpleImputer`) and One-Hot Encoding (`OneHotEncoder`).
+- **Model Training**: Trained a **Logistic Regression** classifier on the preprocessed dataset.
+- **Model Evaluation**: Comprehensive evaluation using accuracy, confusion matrix, precision, recall, and F1-score.
+
+#### 📊 Results
+- **Accuracy**: `82.17%`
+- **Confusion Matrix**:
+  - True Negatives (TN): 78 | False Positives (FP): 10
+  - False Negatives (FN): 18 | True Positives (TP): 51
+- **Classification Report**:
+  - **Survived (Class 1)**: Precision: `0.84`, Recall: `0.74`, F1-score: `0.78`
+  - **Not Survived (Class 0)**: Precision: `0.81`, Recall: `0.89`, F1-score: `0.85`
+
+#### 📌 Current Status & Execution
+- **Current Status**: Jupyter Notebook (`titanic_survival_prediction_model.ipynb`)
+- **Execution**: Open the notebook in VS Code or Jupyter, select the virtual environment (`.venv`) as the kernel, and run all cells.
+
 ---
 
 ## 🛠️ Setup & Environment
@@ -53,6 +78,8 @@ pip install -r requirements.txt
 DecodeLabs-Internship/
 ├── 01_Project_Rule_Based_AI_Chatbot/
 │   └── chatbot.py
+├── 02_Project_Titanic_Survival_Prediction/
+│   └── titanic_survival_prediction_model.ipynb
 ├── requirements.txt
 └── README.md
 ```
